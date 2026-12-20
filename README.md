@@ -23,3 +23,4 @@ Firefoxでページの余白をタップしたときに、入力欄をタップ�
 ## 附記
 
 - 物理キーボードが繋がっている状態において、Firefoxのabout:configの「ui.osk.detect_physical_keyboard」が既定値の「true」のままであれば余白をタップしてもタッチキーボードは表示されないが、「false」であればタッチキーボードが表示される
+- `<body>`に`tabindex="-1"`を付けた上で、`astro:after-swap`イベントで`document.body.focus({ preventScroll: true, focusVisible: false })`が実行されるようにしておくと、タッチキーボードが表示されることを回避できる
